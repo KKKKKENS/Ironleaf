@@ -1,0 +1,22 @@
+Ironleaf
+Copyright 2026 Ironleaf contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material
+--------------------
+
+- Exercise photos are loaded at runtime from free-exercise-db
+  (https://github.com/yuhonas/free-exercise-db), released under the Unlicense (public domain).
+  They are not bundled in this repository. Image provenance should be re-checked before any
+  commercial release.
+
+- The project was scaffolded with create-expo-app (Expo, MIT License,
+  Copyright (c) 2015-present 650 Industries, Inc.). Remaining template code (theme helpers,
+  themed components) keeps that notice.
+
+- Product ideas were studied from openGym (https://github.com/DuarteSantos8/openGym, AGPL-3.0).
+  No openGym code, text, exercise descriptions, images or animations are included; see
+  docs/borrow-notes.md for what was borrowed as ideas only.
+
+Exercise names and form cues in src/core/exercises.ts are original to Ironleaf.
