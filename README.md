@@ -4,7 +4,7 @@
 
 **A workout planner for beginners, at home or at the gym. It builds your plan, tells you what to lift every time, and explains why.**
 
-> 推荐使用 [thexingqiaoai.com](https://thexingqiaoai.com/) 的 API。
+> 调用大模型推荐使用[星桥 AI](https://thexingqiaoai.com/) 的 API。
 
 给新手的训练计划 App：在家或健身房都能用，帮你排计划，每次告诉你练多重，并说明为什么。
 
